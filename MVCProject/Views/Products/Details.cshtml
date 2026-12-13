@@ -1,0 +1,30 @@
+﻿@model Product
+@{
+    ViewData["Title"] = "Product Details";
+    Layout = null;
+}
+
+@* <p>Title: @ViewData["Title"]</p>
+<p>Message: @ViewData["Message"]</p> *@
+
+@* <p>Title: @ViewBag.Title</p>
+<p>Count: @ViewBag.Count</p> *@
+
+<table class="table table-bordered table-hover table-active">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>@Model.Id</td>
+            <td>@Model.Name</td>
+            <td>@Model.Price</td>
+            <td>@Model.Description</td>
+        </tr>
+    </tbody>
+</table>

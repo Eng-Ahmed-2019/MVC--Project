@@ -2,7 +2,256 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+@* <div class="card">
+    <h1>Welcome with you here</h1>
+    <h2 id="hh">hiiiiiiiiiiiiiiii</h2>
+    <p>lets get started!</p>
+    <p class="p1">hi, Ahmed</p>
+</div> *@
+
+
+@* <div class="products-container">
+
+    <div class="card">Laptop</div>
+
+    <div class="card">Mouse</div>
+
+    <div class="card">Keyboard</div>
+
+</div> *@
+
+@* <p class="text-danger">Ahmed Gamal Gaber</p>
+
+<button class="btn btn-primary">ClickMe</button>
+
+<br /><br />
+<div class="bg-dark text-white p-3  m-2">
+    Welcome with you here
+</div> *@
+
+@* <div class="container-fluid">
+    Content
+</div> *@
+
+@* <div class="container">
+    <div class="row">
+        <div class="col-12 col-md-6 col-lg-4">
+            Product 1
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            Product 2
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            Product 3
+        </div>
+    </div>
+</div> *@
+
+@* <h1 id="title" style="color: orangered;font-size:40px;text-decoration:dotted;font-style:italic;
+ font-weight:bolder;">Title</h1>
+
+<button class="btn btn-danger" onclick="changeTitle()">Change Title</button>
+
+<script>
+    function changeTitle() {
+        // document.getElementById("title").innerText =
+        //     "Welcome to MVC!";
+        const title = document.getElementById("title");
+        if (title) {
+            title.innerText = "Welcome MR: Ahmed";
+        }
+    }
+
+    // let name = "Ahmed Gamal Gaber"; // String
+    // let price = 1000 // Number
+    // let isActive = true; // Boolean
+    // let quntity = null // Null Value
+    // let un; // undefined
+    // let products = ["w", "s"]; // Array
+    // let o = {
+    //     name: "Ahmed",
+    //     age: 25
+    // }; // Object
+
+    // let x = 10;
+    // let y = 20;
+
+    // console.log(x + y);
+    // console.log(x - y);
+    // console.log(x * y);
+    // console.log(x / y);
+    // console.log(x % y);
+
+    // console.log(10 > 5); // true
+    // console.log(10 === 10); // true
+    // console.log(10 == "10"); // true
+    // console.log(10 === "10"); // false
+    // console.log(10 != 5); // true
+    // console.log(5 != 5); // false
+    // console.log(5 != "5"); // false
+    // console.log(5 !== "5"); // true
+
+    // for (let i = 1; i <= 5; i++) {
+    //     console.log(i);
+    // }
+
+    // const products = ["Laptop", "Mouse", "Keyboard"];
+    // for (const product of products) {
+    //     console.log(product);
+    // }
+
+    // const prices = [100, 200, 300, 400];
+    // const expensive = prices.filter(p => p > 200);
+    // const n = prices.map(p => p * 2);
+    // console.log(expensive);
+    // console.log(n);
+
+    // function calcTotal(myPrice, quantity) {
+    //     return myPrice * quantity;
+    // }
+    // const total = calcTotal(10, 20);
+    // console.log(total);
+
+    // const r = (mypp, myqq) => mypp * myqq;
+    // console.log(r(10, 20));
+</script> *@
+
+@* <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0" />
+        <title>@ViewData["Title"] - Ahmed</title>
+    </head>
+    <body>
+        <h1 id="header">أهلاً بك يا أحمد</h1>
+        <p class="description">هذا النص الأول سيتم تغييره.</p>
+        <p class="description">هذا النص الثاني لن يتأثر لأن querySelector تختار الأول فقط.</p>
+
+        <input type="text" placeholder="اكتب اسمك هنا">
+        <button id="action-btn">تحديث الصفحة</button>
+
+        <script>
+            const btn = document.querySelector("#action-btn");
+            btn.addEventListener("click", () => {
+
+                const inputField = document.querySelector("input[type='text']");
+                const userName = inputField.value || "أحمد";
+
+                const title = document.querySelector("#header");
+                title.innerText = `مرحبًا بك، ${userName}!`;
+
+                const firstDesc = document.querySelector(".description");
+                firstDesc.innerText = "تم تحديث هذا العنصر بنجاح باستخدام querySelector!";
+                firstDesc.style.fontWeight = "bold";
+            })
+        </script>
+    </body>
+</html> *@
+
+@* <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0" />
+        <title>@ViewData["Title"] - Ahmed</title>
+    </head>
+    <body>
+        <h3>My-Tasks</h3>
+        <input type="text" id="task-input" placeholder="enter your new task" />
+        <button id="add-btn">Add</button>
+
+        <ul id="my-list">
+            <li>C#</li>
+        </ul>
+
+        <script>
+            const input = document.querySelector("#task-input");
+            const addBtn = document.querySelector("#add-btn");
+            const list = document.querySelector("#my-list");
+
+            addBtn.addEventListener("click", () => {
+                alert("Task Saved, " + `${input.value}`);
+                if (input.value.trim() === "") {
+                    return;
+                }
+
+                const newLI = document.createElement("li");
+                newLI.innerText = input.value;
+
+                list.appendChild(newLI);
+
+                input.value = "";
+            })
+        </script>
+    </body>
+</html> *@
+
+@* <label>Price</label>
+<input type="number" id="price" value="1000"/>
+
+<label>Quantity</label>
+<input type="number" id="quantity" value="2" />
+
+<button onclick="calcTotal()">Calc</button>
+
+<br /><br />
+
+<h3 style="color:black;font-size:30px;" id="total">Total: 2000</h3>
+
+<script>
+    const p = document.getElementById("price");
+    const q = document.getElementById("quantity");
+    const t = document.getElementById("total");
+
+    function calcTotal() {
+        const myPrice = Number(p.value) || 0;
+        const myQuantity = Number(q.value) || 0;
+        const myTotal = myPrice * myQuantity;
+
+        t.innerText = `Total: ${myTotal}`;
+        t.style.color = "orangered";
+        t.style.fontSize = "70px";
+    }
+</script> *@
+
+@* <form id="myForm">
+    <input type="text" id="pname" placeholder="Product Name" />
+    <button type="submit" id="btn">Save</button>
+    <br />
+    <br />
+    <p id="error"></p>
+</form>
+
+<script>
+    const form = document.getElementById("myForm");
+    const input = document.querySelector("input[type='text']")
+    const error = document.getElementById("error");
+    const btn = document.getElementById("btn");
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (input.value.trim() === "") {
+            error.innerText = "enter product name";
+            error.style.color = "red";
+            error.style.fontSize = "16px";
+            return;
+        }
+
+        alert(`Saved, ${input.value}`);
+        error.innerText = input.value;
+        error.style.color = "green";
+        error.style.fontSize = "70px";
+    });
+</script> *@
+
+
+@* <div class="text-center">
+    <h1 id="welcome-title">Welcome</h1>
+    <button id="change-btn" class="btn btn-primary">تغيير النص</button>
 </div>
+
+@section Scripts {
+    <script src="~/js/home-index.js" asp-append-version="true"></script>
+} *@
